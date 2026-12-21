@@ -6,37 +6,79 @@ Crea tu personaje is a free browser game for learners of Spanish (levels A1 to B
 
 The game uses European (Spain) Spanish.
 
-# How to play
-Press Comenzar, then choose an interest, a name and a gender for the character. The character does not have to be like the player.
-Make choices from the dropdown menus. The drawing updates as you choose.
-Fill in the short exercises. Each sentence has one gap, the verb, chosen from a list. Press Comprobar to check.
-Read or copy the finished description.
-Press Seguir desarrollando to move on to the next level. Each level adds more to the same character.
-At any point, press Generar ficha de personaje to open a printable character sheet.
+## How to play
 
-# Levels
-Level	What the player adds
-A1	Basic description: name, age, appearance, a companion
-A2	Details: clothes, glasses, beard, hairstyle, bag and its contents, abilities, strengths and weaknesses, dice rolls for six stats, special traits
-B1	Personality and childhood (past tense)
-B2	Decisions, an imagined day, future and conditional sentences
+1. Press **Crear nuevo personaje**, then choose an interest, a made-up name and a gender for the character. The character does not have to be like the player, and players should not use their real names.
+2. Press **¿Cómo es? (Nivel A1)** and make choices from the dropdown menus.
+3. Press **Ver el dibujo** to see the drawing and the description.
+4. Fill in the short exercises: choose the missing verb in each sentence, then press **Comprobar**.
+5. Press **Añadir más características** to move on to the next level. The button unlocks at 7 correct answers out of 10, or straight away when the exercises are off.
+6. Press **Generar ficha de personaje** at any level to open a printable character sheet. At the end of B2 the game congratulates the player and offers the sheet and a mini diploma.
+
+## Levels
+
+| Level | What the player adds |
+| --- | --- |
+| A1 | Basic description: name, age, height, hair, eyes, glasses, personality, home, likes, role, own object |
+| A2 | Clothes, beard, bag and its contents, companion, abilities, strengths and weaknesses, six dice-rolled stats, special traits |
+| B1 | Personality, wishes, childhood (past tense), goals, future, advice |
+| B2 | Free time and decisions (conditional), dreamed power, attitude, changes, principles, regrets, secrets |
+
 Every level builds on the previous one, and the copied description always contains everything chosen so far.
 
-# Interests
-Six themes change the colours, the header icon and the available options: exchange student, sport, animals, fantasy, mystery and music.
+## Interests
 
-# Menu
-The menu button (three lines, top left) has three switches:
+Six themes change the colours, the level pictures and the available options: exchange student, sport, animals, fantasy, mystery and music. The page header always shows the welcome picture.
 
-Mostrar inglés shows English help next to the Spanish text.
-Mostrar ejercicios shows or hides the fill-in exercises. With the exercises off, the description and the continue button appear straight away.
-Mostrar soluciones shows a solutions button in each exercise.
-Character sheet
+## Options
 
-The sheet shows the theme design, the drawing, the six stats and the description. Page 1 holds the present tense information. Page 2 (past, future and conditional) only appears once the B1 level is finished. The sheet is laid out for A4 portrait and works in black and white. Use Ctrl+P (Cmd+P on Mac) if the print dialog does not open by itself.
+The gear button on the right opens the options:
 
-# Accessibility
-The game is built to meet WCAG 2.2 level AA, using native HTML elements first and ARIA only where needed. Everything can be used with a keyboard, text can be enlarged to 200 percent, the layout reflows down to 320 pixels wide, state is never shown by colour alone, and animation is turned off when the system asks for reduced motion.
+1. **Modo práctica** or **Modo examen**. In practice mode every switch below can be changed freely, and the final result of the exercises counts. In test mode the exercises are always on, the English translations and the solutions are always off, and the result of the first check counts; the player can still correct the answers and move on. The mode is chosen before the character is started and stays fixed for that character; to change it, use **Crear nuevo personaje**.
+2. **Show English translations (Mostrar inglés)** shows English help next to the Spanish text. The English follows the character's gender (he, she, they).
+3. **Mostrar ejercicios** shows or hides the fill-in exercises.
+4. **Mostrar soluciones** (only with the exercises on) shows a solutions button in each exercise.
+5. **Cambiar características del nivel** goes back to the choices of the current level.
+6. **Crear nuevo personaje** deletes the saved character and starts again, after a confirmation question. The settings are kept.
 
-# Privacy
-The game is a single HTML file. It makes no network requests and collects no data. Progress is kept only in the browser's local storage on the player's own device.
+The game itself is in Spanish; the welcome page is in English.
+
+## Character sheet and diploma
+
+The character sheet shows the picture of the highest level reached, the drawing and only the information filled in so far, plus the grammar score when the exercises were on. It is laid out for A4 portrait.
+
+The mini diploma appears at the end of B2 when the exercises were on for at least one level. It shows the grammar score by level, the mode and the date. The player can type a name on it before printing; this name is not saved.
+
+Use **Ctrl+P** (**Cmd+P** on Mac) if the print dialog does not open by itself.
+
+## Accessibility
+
+The game is built to meet WCAG 2.2 level AA, using native HTML elements first and ARIA only where needed. Everything can be used with a keyboard, text can be enlarged to 200 percent, the layout reflows down to 320 pixels wide, state is never shown by colour alone, and animation is turned off when the system asks for reduced motion. Each exercise gap is announced together with its full sentence.
+
+## Privacy
+
+The game is a single HTML file, pictures included. Progress is kept only in the browser's local storage on the player's own device.
+
+When the game runs on its public website, it counts visits and a few anonymous events (a new character started, a level reached, a character sheet or a diploma opened) with GoatCounter. GoatCounter uses no cookies and stores no personal data. Names typed into the game are never sent anywhere. Inside other hosts, such as a Claude artifact, nothing is counted.
+
+## Running the game
+
+Open `index.html` in any modern browser. No installation or build step is needed.
+
+To publish with GitHub Pages: in the repository, go to Settings, then Pages, choose the `main` branch and the `/ (root)` folder, and save. `index.html` must be in the root of the repository.
+
+## Testing
+
+A manual tester worksheet covering basic function, accessibility and content checks is available for people who test the game without technical training.
+
+## License
+
+Copyright (c) 2026 Andrea Fejes. All rights reserved. The game may not be used or reused for commercial purposes, and no part of it may be copied, modified or redistributed without the owner's written permission. See the `LICENSE` file for the full terms.
+
+## Files
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | The whole game: page, styles, scripts, all text and the header pictures |
+| `README.md` | This file |
+| `LICENSE` | Terms of use |
