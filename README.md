@@ -2,7 +2,7 @@
 
 Create, draw and describe a character in Spanish, then print it as a character sheet.
 
-Crea tu personaje is a free browser game for learners of Spanish (levels A1 to B2). Students pick an interest, choose their character's looks and personality from dropdown menus, watch the drawing change, and then describe the character in Spanish with short fill-in exercises. At the end they can print a character sheet in the style of a role-playing game.
+Crea tu personaje is a free browser game for adult and teenage learners of Spanish (levels A1 to B2). Players pick an interest, choose their character's looks and personality from dropdown menus, watch the drawing change, and then describe the character in Spanish with short fill-in exercises. At the end they can print a character sheet in the style of a role-playing game.
 
 The game uses European (Spain) Spanish.
 
@@ -13,7 +13,7 @@ The game uses European (Spain) Spanish.
 3. Press **Ver el dibujo** to see the drawing and the description.
 4. Fill in the short exercises: choose the missing verb in each sentence, then press **Comprobar**.
 5. Press **Añadir más características** to move on to the next level. The button unlocks at 7 correct answers out of 10, or straight away when the exercises are off.
-6. Press **Generar ficha de personaje** at any level to open a printable character sheet. At the end of B2 the game congratulates the player and offers the sheet and a mini diploma.
+6. Press **Generar ficha de personaje** at any level to open a printable character sheet. At the end of B2 the game congratulates the player and offers the sheet and a mini certificate.
 
 ## Levels
 
@@ -43,11 +43,11 @@ The gear button on the right opens the options:
 
 The game itself is in Spanish; the welcome page is in English.
 
-## Character sheet and diploma
+## Character sheet and mini certificate
 
 The character sheet shows the picture of the highest level reached, the drawing and only the information filled in so far, plus the grammar score when the exercises were on. It is laid out for A4 portrait.
 
-The mini diploma appears at the end of B2 when the exercises were on for at least one level. It shows the grammar score by level, the mode and the date. The player can type a name on it before printing; this name is not saved.
+The mini certificate (titled *Diploma de Crea tu personaje*) appears at the end of B2 when the exercises were on for at least one level. It shows the grammar score by level, the mode and the date. The player can type a name on it before printing; this name is not saved.
 
 Use **Ctrl+P** (**Cmd+P** on Mac) if the print dialog does not open by itself.
 
@@ -55,11 +55,21 @@ Use **Ctrl+P** (**Cmd+P** on Mac) if the print dialog does not open by itself.
 
 The game is built to meet WCAG 2.2 level AA, using native HTML elements first and ARIA only where needed. Everything can be used with a keyboard, text can be enlarged to 200 percent, the layout reflows down to 320 pixels wide, state is never shown by colour alone, and animation is turned off when the system asks for reduced motion. Each exercise gap is announced together with its full sentence.
 
+Every passage is marked with its own language: the welcome page, the skip links and the English hints are marked as English, and the game text is marked as Spanish, so screen readers read each with the right pronunciation. The character drawing has a text description with English labels and Spanish values. Decorative header pictures are hidden from screen readers.
+
+### Known limitation
+
+The name field on the mini certificate has browser autofill switched off (`autocomplete="off"`). WCAG 2.2 success criterion 1.3.5 (Identify Input Purpose) asks for autofill support on fields that collect information about the user. The game is also used by minors, and autofill would offer the stored real name of whoever uses the device, so it stays off on purpose to protect players' privacy.
+
+## Support
+
+The game was made pro bono and is free to use. Anyone who finds it useful can support the work on [Buy Me a Coffee](https://buymeacoffee.com/inkluziweb). The link appears on the welcome page and, in Practice mode only, below the final screen. It never appears in Test mode, which is meant for class use, or on the printed sheet or mini certificate.
+
 ## Privacy
 
 The game is a single HTML file, pictures included. Progress is kept only in the browser's local storage on the player's own device.
 
-When the game runs on its public website, it counts visits and a few anonymous events (a new character started, a level reached, a character sheet or a diploma opened) with GoatCounter. GoatCounter uses no cookies and stores no personal data. Names typed into the game are never sent anywhere. Inside other hosts, such as a Claude artifact, nothing is counted.
+When the game runs on its public website, it counts visits and a few anonymous events (a new character started, a level reached, a character sheet or a mini certificate opened, the support link clicked) with GoatCounter. GoatCounter uses no cookies and stores no personal data. Names typed into the game are never sent anywhere. Inside other hosts, such as a Claude artifact, nothing is counted.
 
 ## Running the game
 
