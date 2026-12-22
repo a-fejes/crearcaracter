@@ -6,6 +6,8 @@ Crea tu personaje is a free browser game for adult and teenage learners of Spani
 
 The game uses European (Spain) Spanish.
 
+> **Disclaimer:** Crea tu personaje is a hobby project, built and maintained in spare time, not a commercial product or an official course. Support is welcome and goes towards its further development: see [Support](#support).
+
 ## How to play
 
 1. Press **Crear nuevo personaje**, then choose an interest, a made-up name and a gender for the character. The character does not have to be like the player, and players should not use their real names.
@@ -63,7 +65,7 @@ The name field on the mini certificate has browser autofill switched off (`autoc
 
 ## Support
 
-The game was made pro bono and is free to use. Anyone who finds it useful can support the work on [Buy Me a Coffee](https://buymeacoffee.com/inkluziweb). The link appears on the welcome page and, in Practice mode only, below the final screen. It never appears in Test mode, which is meant for class use, or on the printed sheet or mini certificate.
+The game is a hobby project, made pro bono and free to use. Support helps fund its further development, such as new themes, levels and fixes. Anyone who finds it useful can contribute on [Buy Me a Coffee](https://buymeacoffee.com/inkluziweb). The link appears on the welcome page and, in Practice mode only, below the final screen. It never appears in Test mode, which is meant for class use, or on the printed sheet or mini certificate.
 
 ## Privacy
 
