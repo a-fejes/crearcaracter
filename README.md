@@ -34,16 +34,18 @@ Six themes change the colours, the level pictures and the available options: exc
 
 ## Options
 
+The welcome page has two quick switches, **Show English translations** and **Show exercises** (on by default), and two sections that open on demand: **How it works** and **For teachers / Para profesores**, which explains the two modes.
+
 The gear button on the right opens the options:
 
-1. **Modo práctica** or **Modo examen**. In practice mode every switch below can be changed freely, and the final result of the exercises counts. In test mode the exercises are always on, the English translations and the solutions are always off, and the result of the first check counts; the player can still correct the answers and move on. The mode is chosen before the character is started and stays fixed for that character; to change it, use **Crear nuevo personaje**.
-2. **Show English translations (Mostrar inglés)** shows English help next to the Spanish text. The English follows the character's gender (he, she, they).
-3. **Mostrar ejercicios** shows or hides the fill-in exercises.
-4. **Mostrar soluciones** (only with the exercises on) shows a solutions button in each exercise.
-5. **Cambiar características del nivel** goes back to the choices of the current level.
-6. **Crear nuevo personaje** deletes the saved character and starts again, after a confirmation question. The settings are kept.
+1. **Practice mode** or **Test mode**. Practice mode is the default. In practice mode every switch below can be changed freely, and the best result of the exercises counts. In test mode the exercises are always on, the English translations and the solutions are always off, and the result of the first check counts; the player can still correct the answers and move on. The mode is chosen before the character is started and stays fixed for that character; to change it, use **Crear nuevo personaje**.
+2. **Show English translations** shows English help next to the Spanish text. The English follows the character's gender (he, she, they).
+3. **Show exercises** shows or hides the fill-in exercises.
+4. **Show answers** (only with the exercises on) shows a solutions button in each exercise.
+5. **Change the features of level …** goes back to the choices of the current level.
+6. **Create a new character** deletes the saved character and starts again, after a confirmation question. The settings are kept.
 
-The game itself is in Spanish; the welcome page is in English.
+The game content is in Spanish. The welcome page, the options, the instructions, the error messages and the hints for screen readers are always in English, because the game is for people who are still learning Spanish.
 
 ## Character sheet and mini certificate
 
