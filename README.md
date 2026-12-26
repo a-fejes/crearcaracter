@@ -12,7 +12,7 @@ The game uses European (Spain) Spanish.
 
 1. Press **Crear nuevo personaje**, then choose an interest, a made-up name and a gender for the character. The character does not have to be like the player, and players should not use their real names.
 2. Press **¿Cómo es? (Nivel A1)** and make choices from the dropdown menus.
-3. Press **Ver el dibujo** to see the drawing and the description.
+3. Press **Ver características** to see the drawing and the description.
 4. Fill in the short exercises: choose the missing verb in each sentence, then press **Comprobar**.
 5. Press **Añadir más características** to move on to the next level. The button unlocks at 7 correct answers out of 10, or straight away when the exercises are off.
 6. Press **Generar ficha de personaje** at any level to open a printable character sheet. At the end of B2 the game congratulates the player and offers the sheet and a mini certificate.
@@ -34,16 +34,17 @@ Six themes change the colours, the level pictures and the available options: exc
 
 ## Options
 
-The welcome page has two quick switches, **Show English translations** and **Show exercises** (on by default), and two sections that open on demand: **How it works** and **For teachers / Para profesores**, which explains the two modes.
+The welcome page has three quick switches, **Show English translations**, **Screen reader friendly version** and **Show grammar exercises** (on by default), and two sections that open on demand: **How it works** and **For teachers / Para profesores**, which explains the two modes.
 
 The gear button on the right opens the options:
 
-1. **Practice mode** or **Test mode**. Practice mode is the default. In practice mode every switch below can be changed freely, and the best result of the exercises counts. In test mode the exercises are always on, the English translations and the solutions are always off, and the result of the first check counts; the player can still correct the answers and move on. The mode is chosen before the character is started and stays fixed for that character; to change it, use **Crear nuevo personaje**.
+1. **Practice mode** or **Test mode**. Practice mode is the default. In practice mode every option below can be changed freely, and the best result of the exercises counts. In test mode the exercises are always on, the English translations and the solutions are always off, and the result of the first check counts; the player can still correct the answers and move on. The mode is chosen before the character is started and stays fixed for that character; to change it, use **Crear nuevo personaje**.
 2. **Show English translations** shows English help next to the Spanish text. The English follows the character's gender (he, she, they).
-3. **Show exercises** shows or hides the fill-in exercises.
-4. **Show answers** (only with the exercises on) shows a solutions button in each exercise.
-5. **Change the features of level …** goes back to the choices of the current level.
-6. **Create a new character** deletes the saved character and starts again, after a confirmation question. The settings are kept.
+3. **Screen reader friendly version** turns every dropdown menu into radio buttons. It is available in both modes and is off by default.
+4. **Show grammar exercises** shows or hides the fill-in exercises.
+5. **Show answers** (only with the exercises on) shows a solutions button in each exercise.
+6. **Change the features of level …** goes back to the choices of the current level.
+7. **Create a new character** deletes the saved character and starts again, after a confirmation question. The settings are kept.
 
 The game content is in Spanish. The welcome page, the options, the instructions, the error messages and the hints for screen readers are always in English, because the game is for people who are still learning Spanish.
 
@@ -59,7 +60,11 @@ Use **Ctrl+P** (**Cmd+P** on Mac) if the print dialog does not open by itself.
 
 The game is built to meet WCAG 2.2 level AA, using native HTML elements first and ARIA only where needed. Everything can be used with a keyboard, text can be enlarged to 200 percent, the layout reflows down to 320 pixels wide, state is never shown by colour alone, and animation is turned off when the system asks for reduced motion. Each exercise gap is announced together with its full sentence.
 
-Every passage is marked with its own language: the welcome page, the skip links and the English hints are marked as English, and the game text is marked as Spanish, so screen readers read each with the right pronunciation. The character drawing has a text description with English labels and Spanish values. Decorative header pictures are hidden from screen readers.
+Every passage is marked with its own language: the welcome page, the skip links and the English hints are marked as English, and the game text is marked as Spanish, so that screen readers can switch pronunciation. English translations stand next to buttons, field labels and radio buttons, not inside them, because some screen readers read a whole control in one language. The character drawing has a text description with English labels and Spanish values. Decorative header pictures are hidden from screen readers.
+
+### Screen reader friendly version
+
+Some screen readers, including VoiceOver, may read the options of a dropdown menu with the voice of the device, even when the options are marked as Spanish. The **Screen reader friendly version** switch, on the welcome page and in the options, shows the same choices as native radio buttons, which are read in Spanish. This version also shows the results of the dice and the trait cards without animation. The title of every group of choices is a heading, so screen reader users can move between groups with their heading commands. The game works the same way in both versions, and the switch can be changed at any time without losing any choices.
 
 ### Known limitation
 
@@ -74,12 +79,6 @@ The game is a hobby project, made pro bono and free to use. Support helps fund i
 The game is a single HTML file, pictures included. Progress is kept only in the browser's local storage on the player's own device.
 
 When the game runs on its public website, it counts visits and a few anonymous events (a new character started, a level reached, a character sheet or a mini certificate opened, the support link clicked) with GoatCounter. GoatCounter uses no cookies and stores no personal data. Names typed into the game are never sent anywhere. Inside other hosts, such as a Claude artifact, nothing is counted.
-
-## Running the game
-
-Open `index.html` in any modern browser. No installation or build step is needed.
-
-To publish with GitHub Pages: in the repository, go to Settings, then Pages, choose the `main` branch and the `/ (root)` folder, and save. `index.html` must be in the root of the repository.
 
 ## Testing
 
