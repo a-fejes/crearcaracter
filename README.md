@@ -82,7 +82,7 @@ The game is a hobby project, made pro bono and free to use. Support helps fund i
 
 The game is a single HTML file, pictures included. Progress is kept only in the browser's local storage on the player's own device.
 
-When the game runs on its public website, it counts visits and a few anonymous events (a new character started, a level reached, a character sheet or a mini certificate opened, the support or feedback link clicked) with GoatCounter. GoatCounter uses no cookies and stores no personal data. Names typed into the game are never sent anywhere. Inside other hosts, such as a Claude artifact, nothing is counted.
+When the game runs on its public website, it counts visits and a few anonymous events (a new character started, a game started in Test mode, a level unlocked or opened, a character sheet or a mini certificate opened, the English translations or the screen reader friendly version switched on or off, the support or feedback link clicked) with GoatCounter. GoatCounter uses no cookies and stores no personal data. Names typed into the game are never sent anywhere. Inside other hosts, such as a Claude artifact, nothing is counted.
 
 ## Testing
 
