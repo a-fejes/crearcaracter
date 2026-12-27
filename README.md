@@ -70,6 +70,10 @@ Some screen readers, including VoiceOver, may read the options of a dropdown men
 
 The name field on the mini certificate has browser autofill switched off (`autocomplete="off"`). WCAG 2.2 success criterion 1.3.5 (Identify Input Purpose) asks for autofill support on fields that collect information about the user. The game is also used by minors, and autofill would offer the stored real name of whoever uses the device, so it stays off on purpose to protect players' privacy.
 
+## Feedback
+
+The footer of every game screen links to a short [feedback form](https://forms.gle/oRGDwkkB1UzPSuM49) in English and Hungarian. It opens in a new tab, so the game stays where it was. The form runs on Google Forms, outside the game. The link is not on the printed sheet or mini certificate.
+
 ## Support
 
 The game is a hobby project, made pro bono and free to use. Support helps fund its further development, such as new themes, levels and fixes. Anyone who finds it useful can contribute on [Buy Me a Coffee](https://buymeacoffee.com/inkluziweb). The link appears on the welcome page and, in Practice mode only, below the final screen. It never appears in Test mode, which is meant for class use, or on the printed sheet or mini certificate.
@@ -78,7 +82,7 @@ The game is a hobby project, made pro bono and free to use. Support helps fund i
 
 The game is a single HTML file, pictures included. Progress is kept only in the browser's local storage on the player's own device.
 
-When the game runs on its public website, it counts visits and a few anonymous events (a new character started, a level reached, a character sheet or a mini certificate opened, the support link clicked) with GoatCounter. GoatCounter uses no cookies and stores no personal data. Names typed into the game are never sent anywhere. Inside other hosts, such as a Claude artifact, nothing is counted.
+When the game runs on its public website, it counts visits and a few anonymous events (a new character started, a level reached, a character sheet or a mini certificate opened, the support or feedback link clicked) with GoatCounter. GoatCounter uses no cookies and stores no personal data. Names typed into the game are never sent anywhere. Inside other hosts, such as a Claude artifact, nothing is counted.
 
 ## Testing
 
